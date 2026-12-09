@@ -230,6 +230,7 @@ I created this resource list for my personal use. I hope you find it useful too.
 [Hum3D](https://hum3d.com/free/) <br />
 [🆓 MorphoSource](https://www.morphosource.org/) <br />
 [🆓 poly.pizza](https://poly.pizza/) <br />
+[🆓 Mint Free 3D Models](https://mint.gg/free-3d-models) <br />
 [🆓 HDRi Haven](https://hdri-haven.com/) <br />
 ### 3D Modelling Tools
 [🆓⚒️ Blender](https://www.blender.org/) <br />
