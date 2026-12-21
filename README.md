@@ -247,6 +247,7 @@ I created this resource list for my personal use. I hope you find it useful too.
 [⚒️ Maya](https://www.autodesk.com/products/maya) <br />
 [⚒️ Marvelous Designer](https://www.marvelousdesigner.com/) <br />
 [⚒️ 3D Character Maker](https://www.reallusion.com/character-creator/) <br />
+[⚒️ Seele AI](https://www.seeles.ai/3d-generator) <br />
 ### Photogrammetry
 Photogrammetry is a technique that uses photographs to construct 3D models of objects, buildings, or landscapes. The process involves taking multiple photos of the subject from various angles and then analysing them with specialised software to generate a 3D model. <br />
 <br />
