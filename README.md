@@ -231,6 +231,7 @@ I created this resource list for my personal use. I hope you find it useful too.
 [🆓 MorphoSource](https://www.morphosource.org/) <br />
 [🆓 poly.pizza](https://poly.pizza/) <br />
 [🆓 Mint Free 3D Models](https://mint.gg/free-3d-models) <br />
+[🆓 Horrd (CC0 GLB models under 2 MB)](https://horrd.com/models/small-glb/) <br />
 [🆓 HDRi Haven](https://hdri-haven.com/) <br />
 ### 3D Modelling Tools
 [🆓⚒️ Blender](https://www.blender.org/) <br />
